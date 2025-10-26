@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.exe
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.deps.json
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.runtimeconfig.json
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.dll
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\bin\Debug\net8.0\Generics, Operator overloading.pdb
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.AssemblyInfo.cs
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.dll
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\refint\Generics, Operator overloading.dll
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.pdb
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\Generics, Operator overloading.genruntimeconfig.cache
+C:\Users\user\Desktop\C#\Generics, Operator overloading\Generics, Operator overloading\Generics, Operator overloading\obj\Debug\net8.0\ref\Generics, Operator overloading.dll
